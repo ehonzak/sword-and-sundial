@@ -6,7 +6,7 @@ A fantasy strategy game for the browser. Move your pieces on a board whose squar
 
 ![The board at dusk: Light's pieces in front, Dark's at the far end, with special squares between them](board.jpg)
 
-- Sixteen creatures a side, seven spells, five boards, and a new landscape for every game.
+- Sixteen creatures a side, three sets of pieces for each side, seven spells, five boards, and a new landscape for every game.
 - Hold all five power points or defeat every enemy to win. Once an enemy is down to three pieces, four power points are enough.
 - Play Light or Dark against the computer, at three levels.
 - "Learn to play" has two short lessons, one for fighting and one for the board.
